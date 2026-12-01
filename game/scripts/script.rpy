@@ -1,21 +1,63 @@
-define e = Character("Eileen")
-define e_nvl = Character("Eileen", kind=nvl)
+# vn character definitions
+define p = Character("[name]")
+
+# scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
 image cafe bg = "images/Cafe_Interior.jpg"
+
+# player sprites
 image player_angry = "images/sk_bc_angry.png"
 image player_blush_smile = "images/sk_bc_blushsmile.png"
 image player_confused = "images/sk_bc_confusedsmile.png"
 image player_laugh = "images/sk_bc_happylaugh.png"
 image player_happy = "images/sk_bc_happysmile.png"
 image player_sad = "images/sk_bc_sad.png"
-image worried = "images/sk_bc_worried.png"
+image player_worried = "images/sk_bc_worried.png"
+
+# boy n1 sprites
+image boy_n1_angry = "images/aravind_modnhoodieblond_angry.png"
+image boy_n1_happy = "images/aravind_modnhoodieblond_happysmile.png"
+image boy_n1_sad = "images/aravind_modnhoodieblond_sad.png"
+
+# boy n2 sprites
+image boy_n2_angry = "images/aravind_modnhoodiecocoa_angry.png"
+image boy_n2_happy = "images/aravind_modnhoodiecocoa_happysmile.png"
+image boy_n2_sad = "images/aravind_modnhoodiecocoa_sad.png"
+
+# boy n3 sprites
+image boy_n3_angry = "images/aravind_modnhoodietan_angry.png"
+image boy_n3_happy = "images/aravind_modnhoodietan_happysmile.png"
+image boy_n3_sad = "images/aravind_modnhoodietan_sad.png"
+
+# boy n4 sprites
+image boy_n4_angry = "images/modnh_bgd_angry.png"
+image boy_n4_happy = "images/modnh_bgd_happysmile.png"
+image boy_n4_sad = "images/modnh_bgd_sad.png"
+
+# Old man Sprites
+image old_man_angry = "images/mmk_mdnylw_happylaugh.png"
+image old_man_happy = "images/sk_bc_happysmile.png"
+image old_man_sad = "images/sk_bc_sad.png"
+
+# girl sprites
+image girl_n1_angry = "images/sk_bc_angry.png"
+image girl_n1_happy = "images/sk_bc_happysmile.png"
+image girl_n1_sad = "images/sk_bc_sad.png"
+
+# drinks
 image b_matcha = "images/ban_matcha.png"
 image iced_tea = "images/iced tea.png"
 image cin_latte = "images/cin_latte.png"
 
+# typewriter animation
+define config.default_textshader = "typewriter"
+default preferences.text_cps = 40
+
+# charcater transform
 transform bigger:
     zoom 1.3
 
+# drink shake animation
 transform shake:
     xalign 0.5
     yalign 0.88
@@ -27,6 +69,8 @@ transform shake:
         repeat 4
     ease 0.15 yoffset 0 rotate 0
 
+
+# game start
 label start:
     scene cafe_outside_bg
     $ renpy.notify("You have started the game!")
@@ -62,9 +106,14 @@ label start:
             "Delicous. You write it down on the blackboard."
             hide iced_tea
 
-    "Everything is ready to open"
-
+    "Everything in the store is ready to open"
+    "You are so exited to see all your hardwork pay off."
+    "And you can't wait for people to try your delicoius drinks"
+    "You open the door, and flip the open sign"
     $ renpy.notify("The store is open!")
+    "And then you wait for your first customer."
+    $ renpy.pause(2.5, hard=True)
+    "An old man walks through the door."
     e_nvl "This is NVL mode."
     e_nvl "This is another line of NVL dialogue."
 

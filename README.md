@@ -14,7 +14,7 @@ I got all my assets from itch.io, here are the Authours. Thankyou so much for ma
 Itsu - https://itsu-saragi.itch.io/: The cafe Backgrounds \
 Otoke Neko and SolarProtag - https://otojang.itch.io/strawberry-jam-gui-pack: Strawberry Jam GUI  Pack \
 LINXUELIAN - https://LINXUELIAN.ITCH.IO: SHOPKEEPER SAM sprite
-
+LINXUELIAN - https://linxuelian.itch.io/charres-modn-mrmckay: Old Man Sprite
 
 
 ## AI Usage
