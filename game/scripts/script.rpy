@@ -1,31 +1,36 @@
 ﻿# The game starts here.
 define e = Character("Eileen")
 define e_nvl = Character("Eileen", kind=nvl)
-image placholder_bg = "placeholder.jpg"
+image cafe_outside_bg = "cafe_street.jpg"
+image cafe bg = "cafe_interior.jpg"
 
 label start:
-    scene placholder_bg
-    $ renpy.notify("You have now started the GUI preview.")
-
-    "Welcome to the Strawberry Jam GUI Preview!"
-    "This GUI Pack was created in collabration between Otoke Neko and SolarProtag."
-    
-    "This is a super long text sentence meant to showcase how very long text sentences will look with the current settings."
-
-    e "Hi! My name is Eileen. I'm a named character."
-    e "This is a longer spoken dialogue line from me to see how the log will look with a character name."
-
+    scene cafe_outside_bg
+    $ renpy.notify("You have started the game!")
+    "After months of preperation, your cafe is finally ready to open."
+    "You have built this place from scratch"
+    "Painted all the walls, designed all of the interior, and created all the drinks."
+    "You write your name on a name tag"
+    $ name = renpy.input("What is your name?")
+    "[name]. What a good sounding name."
+    "You then clean up the cafe, making sure everything is in its place. Their are five minutes until opening."
+    "You quickly realise you have made a big mistake."
+    "You haven't chosen the special yet!"
+    "What drink do you put on the specials"
     menu:
-        "This is the first choice.":
-            "You chose choice 1."
-        "This is the second choice.":
-            "You chose choice 2."
+        "Cinnamon Bun Cold Foam Iced Latte":
+
+        "Banana Pudding Iced Matcha":
+
+        "Mango & Coconut Cloud Iced Tea":
+
+
     e_nvl "This is NVL mode."
     e_nvl "This is another line of NVL dialogue."
 
     $ answer = renpy.input("Type anything:")
 
-    "You typed [answer]."
+
 
     "This concludes the preview."
 
