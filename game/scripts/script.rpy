@@ -1,8 +1,14 @@
-﻿# The game starts here.
 define e = Character("Eileen")
 define e_nvl = Character("Eileen", kind=nvl)
 image cafe_outside_bg = "cafe_street.jpg"
 image cafe bg = "cafe_interior.jpg"
+image player_angry = "sk_bc_angry.png"
+image player_blush_smile = "sk_bc_blushsmile.png"
+image player_confused = "sk_bc_confusedsmile.png"
+image player_laugh = "sk_bc_happylaugh.png"
+image player_happy = "game/images/sk_bc_happysmile.png"
+image player_sad = "game/images/sk_bc_sad.png"
+image worried = "game/images/sk_bc_worried.png"
 
 label start:
     scene cafe_outside_bg
@@ -19,18 +25,25 @@ label start:
     "What drink do you put on the specials"
     menu:
         "Cinnamon Bun Cold Foam Iced Latte":
+            $ drink = "Cinnamon Bun Cold Foam Iced Latte"
+            "Delicous. You write it down on the blackboard."
 
         "Banana Pudding Iced Matcha":
+            $ drink = "Banana Pudding Iced Matcha"
+            "Delicous. You write it down on the blackboard."
 
         "Mango & Coconut Cloud Iced Tea":
+            $ drink = "Mango & Coconut Cloud Iced Tea"
+            "Delicous. You write it down on the blackboard."
 
+    "Everything is ready to open"
+
+    $ renpy.notify("The store is open!")
 
     e_nvl "This is NVL mode."
     e_nvl "This is another line of NVL dialogue."
 
     $ answer = renpy.input("Type anything:")
-
-
 
     "This concludes the preview."
 

@@ -12,7 +12,10 @@ A cozy, cute and magical visual novel set inside a small cafe. Make choices, tal
 I got all my assets from itch.io, here are the Authours. Thankyou so much for making theese incredible free assets:
 
 Itsu - https://itsu-saragi.itch.io/: The cafe Backgrounds \
-Otoke Neko and SolarProtag - https://otojang.itch.io/strawberry-jam-gui-pack: Strawberry Jam GUI Pack
+Otoke Neko and SolarProtag - https://otojang.itch.io/strawberry-jam-gui-pack: Strawberry Jam GUI  Pack \
+LINXUELIAN - https://LINXUELIAN.ITCH.IO: SHOPKEEPER SAM sprite
+
+
 
 ## AI Usage
 Most times, I use AI to help me theme my visual novels. This time, I challenged myself (not really), and did the theming from itch.io. It is so beautiful! I didn't use AI at all!
