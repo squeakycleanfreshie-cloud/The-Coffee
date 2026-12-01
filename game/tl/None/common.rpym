@@ -1041,7 +1041,7 @@ translate None strings:
     old "Retry"
     new "Retry"
 
-    # renpy/common/00compat.rpy:470
+    # renpy/common/00compat.rpy:467
     old "Fullscreen"
     new "Fullscreen"
 
@@ -1193,75 +1193,75 @@ translate None strings:
     old "Back (B)"
     new "Back (B)"
 
-    # renpy/common/_errorhandling.rpym:764
+    # renpy/common/_errorhandling.rpym:758
     old "Open"
     new "Open"
 
-    # renpy/common/_errorhandling.rpym:766
+    # renpy/common/_errorhandling.rpym:760
     old "Opens the traceback.txt file in a text editor."
     new "Opens the traceback.txt file in a text editor."
 
-    # renpy/common/_errorhandling.rpym:768
+    # renpy/common/_errorhandling.rpym:762
     old "Copy BBCode"
     new "Copy BBCode"
 
-    # renpy/common/_errorhandling.rpym:770
+    # renpy/common/_errorhandling.rpym:764
     old "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
     new "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/."
 
-    # renpy/common/_errorhandling.rpym:772
+    # renpy/common/_errorhandling.rpym:766
     old "Copy Markdown"
     new "Copy Markdown"
 
-    # renpy/common/_errorhandling.rpym:774
+    # renpy/common/_errorhandling.rpym:768
     old "Copies the traceback.txt file to the clipboard as Markdown for Discord."
     new "Copies the traceback.txt file to the clipboard as Markdown for Discord."
 
-    # renpy/common/_errorhandling.rpym:806
+    # renpy/common/_errorhandling.rpym:800
     old "An exception has occurred."
     new "An exception has occurred."
 
-    # renpy/common/_errorhandling.rpym:835
+    # renpy/common/_errorhandling.rpym:829
     old "Rollback"
     new "Rollback"
 
-    # renpy/common/_errorhandling.rpym:837
+    # renpy/common/_errorhandling.rpym:831
     old "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
     new "Attempts a roll back to a prior time, allowing you to save or choose a different choice."
 
-    # renpy/common/_errorhandling.rpym:840
+    # renpy/common/_errorhandling.rpym:834
     old "Ignore"
     new "Ignore"
 
-    # renpy/common/_errorhandling.rpym:844
+    # renpy/common/_errorhandling.rpym:838
     old "Ignores the exception, allowing you to continue."
     new "Ignores the exception, allowing you to continue."
 
-    # renpy/common/_errorhandling.rpym:846
+    # renpy/common/_errorhandling.rpym:840
     old "Ignores the exception, allowing you to continue. This often leads to additional errors."
     new "Ignores the exception, allowing you to continue. This often leads to additional errors."
 
-    # renpy/common/_errorhandling.rpym:850
+    # renpy/common/_errorhandling.rpym:844
     old "Reload"
     new "Reload"
 
-    # renpy/common/_errorhandling.rpym:852
+    # renpy/common/_errorhandling.rpym:846
     old "Reloads the game from disk, saving and restoring game state if possible."
     new "Reloads the game from disk, saving and restoring game state if possible."
 
-    # renpy/common/_errorhandling.rpym:855
+    # renpy/common/_errorhandling.rpym:849
     old "Console"
     new "Console"
 
-    # renpy/common/_errorhandling.rpym:857
+    # renpy/common/_errorhandling.rpym:851
     old "Opens a console to allow debugging the problem."
     new "Opens a console to allow debugging the problem."
 
-    # renpy/common/_errorhandling.rpym:870
+    # renpy/common/_errorhandling.rpym:864
     old "Quits the game."
     new "Quits the game."
 
-    # renpy/common/_errorhandling.rpym:892
+    # renpy/common/_errorhandling.rpym:886
     old "Parsing the script failed."
     new "Parsing the script failed."
 
@@ -1441,95 +1441,95 @@ translate None strings:
     old "<repr() failed>"
     new "<repr() failed>"
 
-    # renpy/common/00console.rpy:501
+    # renpy/common/00console.rpy:552
     old "Press <esc> to exit console. Type help for help.\n"
     new "Press <esc> to exit console. Type help for help.\n"
 
-    # renpy/common/00console.rpy:505
+    # renpy/common/00console.rpy:556
     old "Ren'Py script enabled."
     new "Ren'Py script enabled."
 
-    # renpy/common/00console.rpy:507
+    # renpy/common/00console.rpy:558
     old "Ren'Py script disabled."
     new "Ren'Py script disabled."
 
-    # renpy/common/00console.rpy:690
+    # renpy/common/00console.rpy:741
     old "The console is using short representations. To disable this, type 'long', and to re-enable, type 'short'"
     new "The console is using short representations. To disable this, type 'long', and to re-enable, type 'short'"
 
-    # renpy/common/00console.rpy:762
+    # renpy/common/00console.rpy:813
     old "help: show this help\n help <expr>: show signature and documentation of <expr>"
     new "help: show this help\n help <expr>: show signature and documentation of <expr>"
 
-    # renpy/common/00console.rpy:786
+    # renpy/common/00console.rpy:837
     old "Help may display undocumented functions. Please check that the function or\nclass you want to use is documented.\n\n"
     new "Help may display undocumented functions. Please check that the function or\nclass you want to use is documented.\n\n"
 
-    # renpy/common/00console.rpy:795
+    # renpy/common/00console.rpy:846
     old "commands:\n"
     new "commands:\n"
 
-    # renpy/common/00console.rpy:805
+    # renpy/common/00console.rpy:856
     old " <renpy script statement>: run the statement\n"
     new " <renpy script statement>: run the statement\n"
 
-    # renpy/common/00console.rpy:807
+    # renpy/common/00console.rpy:858
     old " <python expression or statement>: run the expression or statement"
     new " <python expression or statement>: run the expression or statement"
 
-    # renpy/common/00console.rpy:815
+    # renpy/common/00console.rpy:866
     old "clear: clear the console history"
     new "clear: clear the console history"
 
-    # renpy/common/00console.rpy:819
+    # renpy/common/00console.rpy:870
     old "exit: exit the console"
     new "exit: exit the console"
 
-    # renpy/common/00console.rpy:827
+    # renpy/common/00console.rpy:878
     old "stack: print the return stack"
     new "stack: print the return stack"
 
-    # renpy/common/00console.rpy:849
+    # renpy/common/00console.rpy:900
     old "load <slot>: loads the game from slot"
     new "load <slot>: loads the game from slot"
 
-    # renpy/common/00console.rpy:862
+    # renpy/common/00console.rpy:913
     old "save <slot>: saves the game in slot"
     new "save <slot>: saves the game in slot"
 
-    # renpy/common/00console.rpy:873
+    # renpy/common/00console.rpy:924
     old "reload: reloads the game, refreshing the scripts"
     new "reload: reloads the game, refreshing the scripts"
 
-    # renpy/common/00console.rpy:881
+    # renpy/common/00console.rpy:932
     old "watch <expression>: watch a python expression\n watch short: makes the representation of traced expressions short (default)\n watch long: makes the representation of traced expressions as is"
     new "watch <expression>: watch a python expression\n watch short: makes the representation of traced expressions short (default)\n watch long: makes the representation of traced expressions as is"
 
-    # renpy/common/00console.rpy:918
+    # renpy/common/00console.rpy:969
     old "unwatch <expression>: stop watching an expression"
     new "unwatch <expression>: stop watching an expression"
 
-    # renpy/common/00console.rpy:964
+    # renpy/common/00console.rpy:1015
     old "unwatchall: stop watching all expressions"
     new "unwatchall: stop watching all expressions"
 
-    # renpy/common/00console.rpy:985
+    # renpy/common/00console.rpy:1036
     old "jump <label>: jumps to label"
     new "jump <label>: jumps to label"
 
-    # renpy/common/00console.rpy:1001
+    # renpy/common/00console.rpy:1052
     old "short: Shorten the representation of objects on the console (default)."
     new "short: Shorten the representation of objects on the console (default)."
 
-    # renpy/common/00console.rpy:1005
+    # renpy/common/00console.rpy:1056
     old "long: Print the full representation of objects on the console."
     new "long: Print the full representation of objects on the console."
 
-    # renpy/common/00console.rpy:1009
+    # renpy/common/00console.rpy:1060
     old "escape: Enables escaping of unicode symbols in unicode strings."
     new "escape: Enables escaping of unicode symbols in unicode strings."
 
-    # renpy/common/00console.rpy:1013
+    # renpy/common/00console.rpy:1064
     old "unescape: Disables escaping of unicode symbols in unicode strings and print it as is (default)."
     new "unescape: Disables escaping of unicode symbols in unicode strings and print it as is (default)."
 
