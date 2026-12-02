@@ -218,11 +218,11 @@ label start:
     "Happiness: High"
     p "I guess I gotta start charging if I want to keep this place alive"
     scene cafe_night 
-    show player at center, bigger
+    show player_happy at center, bigger
     "You walk home, and hop straght into bed, tired from the big day you had today."
     scene cafe_bg with fade
     $ renpy.notify("Day 2")
-    show player at center, bigger
+    show player_happy at center, bigger
     "A new day, a new morning, new opportunities"
     "You wake up feeling refreshed, and ready to try your best."
     "You walk to your cafe, and set everything up."
