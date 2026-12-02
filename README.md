@@ -4,6 +4,8 @@ A cozy, cute and magical visual novel set inside a small cafe. Make choices, tal
 ## Features
 - Custom Dialog
 - Branching Decisions
+- Text Input Decisions
+- Custom Expressions
 - Custom Art and Characters
 - Custom Music
 - Cute Theme
@@ -13,9 +15,8 @@ I got all my assets from itch.io, here are the Authours. Thankyou so much for ma
 
 Itsu - https://itsu-saragi.itch.io/: The cafe Backgrounds \
 Otoke Neko and SolarProtag - https://otojang.itch.io/strawberry-jam-gui-pack: Strawberry Jam GUI  Pack \
-LINXUELIAN - https://LINXUELIAN.ITCH.IO: SHOPKEEPER SAM sprite
-LINXUELIAN - https://linxuelian.itch.io/charres-modn-mrmckay: Old Man Sprite
-
+LINXUELIAN - https://LINXUELIAN.ITCH.IO: SHOPKEEPER SAM sprite \
+LINXUELIAN - https://linxuelian.itch.io/charres-modn-mrmckay: Old Man Sprite \
 
 ## AI Usage
 Most times, I use AI to help me theme my visual novels. This time, I challenged myself (not really), and did the theming from itch.io. It is so beautiful! I didn't use AI at all!

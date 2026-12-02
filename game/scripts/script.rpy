@@ -5,7 +5,9 @@ define j = Character("Jake")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
-image cafe bg = "images/Cafe_Interior.jpg"
+image cafe_bg = "images/Cafe_Interior.jpg"
+image cafe_afternoon = "images/Cafe_Interior_Evening.jpg"
+image cafe_night = "images/Cafe_Interior_Night.jpg"
 
 # player sprites
 image player_angry = "images/sk_bc_angry.png"
@@ -126,13 +128,13 @@ label start:
     p "yes! Your my first customer!"
     n "that is nice."
     n "how much will it be?"
-    p "The first 20 customers today get free drinks. So yours is on the house!"
+    p "All customers today get free drinks. So yours is on the house!"
     hide old_man_happy_smile
     show old_man_happy_laugh at left, bigger
     n "that is very nice of you."
     n "I will be coming here in the future if the coffee is nice!"
     "you walk over to the coffee machine, and make his espresso with extra care."
-    # add coffee making game here if you have time
+    # TODO: add coffee making game here if you have time, maybe like a QTE click style?
     "you put his coffee on a plate with a small biscut, and walk over to his table to serve it to him."
     p "here you go!"
     n "thankyou so much!"
@@ -160,8 +162,29 @@ label start:
     menu:
         "I always loved making my own drinks":
             p "I always loved making my own drinks"
+            j "Thats cool. How did you first get into it?"
+            p "I got gifted a matcha set for my birthday, and that got me to fall in love with matcha"
+            p "From then, I learned how to use a coffee machine, and my love for cafe drinks grew stronger and stronger."
+            j "You have just made me really exited for my drink!"
+            p "Let me make it."
+            "You brew the drink with care, taking lots of effort to make sure it tastes good."
+            p "here you go."
+            j "Thankyou."
+            "They drink their [drink] in peace, and they look like they enjoy it."
+            j "Thankyou so much. I always need some time to myself, and I feel like a cafe is the perfect place to get it."
+            p "No worries."
         "I have always wanted to start my own buisness":
             p "I have always wanted to start my own buisness"
+            j "Wow, well you did a really good job desigining this cafe"
+            j "It looks really pretty"
+            p "Thankyou"
+            p "Let me get you your drink!"
+            "You brew the drink with care, taking lots of effort to make sure it tastes good."
+            p "here you go."
+            j "Thankyou."
+            "They drink their [drink] in peace, and they look like they enjoy it."
+            j "Thankyou so much. I always need some time to myself, and I feel like a cafe is the perfect place to get it."
+            p "No worries."
         "My sister always wanted a cafe, so I did it for her":
             p "My sister always wanted a cafe, so I did it for her"
             j "Well I bet she will love this whenever she visits if she hasn't already"
@@ -169,5 +192,28 @@ label start:
             show player_worried at center, bigger
             "A sour taste fills your mouth."
             p "Yeah."
-
+            j "is something wrong?"
+            p "no, your fine. Let me get you your drink."
+            "You brew the drink with care, taking lots of effort to make sure it tastes good."
+            p "here you go."
+            j "Thankyou."
+            "They drink their [drink] in peace, and they look like they enjoy it."
+            j "Thankyou so much. I always need some time to myself, and I feel like a cafe is the perfect place to get it."
+            p "No worries."
+    hide boy_n2_happy
+    hide player_worried
+    scene cafe_afternoon
+    "The rest of the day passes fast, talking to customers, giving out drinks and pouring coffee."
+    "You know you will enjoy the peace, and cozyness of your new life"
+    "For the first time in your life, you feel a weight lifted off your sholders"
+    "A weight of pressure, grive and sadness."
+    "And you can't wait to enjoy it."
+    "You spend the rest of the evening cleaning everything up, and making sure everything is in its place. You count ingredient stock, and caculate the budget"
+    "Customers: 50."
+    "Profits: -$345"
+    "Drinks Poured: 55"
+    "Happiness: Happy"
+    p "I guess I gotta start charging if I want to keep this place alive"
+    scene cafe_night 
+    "You walk home, and hop straght into bed, tired from the big day you had today."
     return
