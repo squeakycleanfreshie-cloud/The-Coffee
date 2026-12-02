@@ -194,6 +194,8 @@ label start:
             p "Yeah."
             j "is something wrong?"
             p "no, your fine. Let me get you your drink."
+            hide player_worried
+            show plauer_happy
             "You brew the drink with care, taking lots of effort to make sure it tastes good."
             p "here you go."
             j "Thankyou."
@@ -203,6 +205,7 @@ label start:
     hide boy_n2_happy
     hide player_worried
     scene cafe_afternoon
+    show player_happy at center, bigger
     "The rest of the day passes fast, talking to customers, giving out drinks and pouring coffee."
     "You know you will enjoy the peace, and cozyness of your new life"
     "For the first time in your life, you feel a weight lifted off your sholders"
@@ -212,9 +215,27 @@ label start:
     "Customers: 50."
     "Profits: -$345"
     "Drinks Poured: 55"
-    "Happiness: Happy"
+    "Happiness: High"
     p "I guess I gotta start charging if I want to keep this place alive"
     scene cafe_night 
+    show player at center, bigger
     "You walk home, and hop straght into bed, tired from the big day you had today."
     scene cafe_bg with fade
+    $ renpy.notify("Day 2")
+    show player at center, bigger
+    "A new day, a new morning, new opportunities"
+    "You wake up feeling refreshed, and ready to try your best."
+    "You walk to your cafe, and set everything up."
+    "Now that you are charging for drinks, how much should a drink be?"
+    $ price_str = ""
+    while price_str.strip() == "":
+        $ price_str = renpy.input("How much should an average drink be? $", allow="0123456789.", length=5)
+    $ drink_price = float(price_str)
+    if drink_price < 5:
+        p "A bit cheap, don't you think?"
+    elif drink_price <= 14:
+        p "I think that is the perfect price."
+    else:
+        p "A bit expensive, don't you think?"
+
     return
