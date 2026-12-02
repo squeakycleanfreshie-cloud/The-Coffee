@@ -1,5 +1,7 @@
 # vn character definitions
 define p = Character("[name]")
+define n = Character("Nick")
+define j = Character("Jake")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -35,9 +37,10 @@ image boy_n4_happy = "images/modnh_bgd_happysmile.png"
 image boy_n4_sad = "images/modnh_bgd_sad.png"
 
 # Old man Sprites
-image old_man_angry = "images/mmk_mdnylw_happylaugh.png"
-image old_man_happy = "images/sk_bc_happysmile.png"
-image old_man_sad = "images/sk_bc_sad.png"
+image old_man_happy_laugh = "images/mmk_mdnylw_happylaugh.png"
+image old_man_angry = "images/mmk_mdnylw_angry.png"
+image old_man_embarrassed = "images/mmk_mdnylw_embarrassed.png"
+image old_man_happy_smile = "images/modnh_bgd_happysmile.png"
 
 # girl sprites
 image girl_n1_angry = "images/sk_bc_angry.png"
@@ -114,7 +117,45 @@ label start:
     "And then you wait for your first customer."
     $ renpy.pause(2.5, hard=True)
     "An old man walks through the door."
-    e_nvl "This is NVL mode."
-    e_nvl "This is another line of NVL dialogue."
+    show old_man_happy_smile at left
+    n "Could I please have a double espresso?"
+    p "take away, or have here?"
+    n "have here."
+    p "At your service!"
+    n "is this place new? I havn't noticed it before."
+    p "yes! Your my first customer!"
+    n "that is nice."
+    n "how much will it be?"
+    p "The first 20 customers today get free drinks. So yours is on the house!"
+    show old_man_happy_laugh at left 
+    n "that is very nice of you."
+    n "I will be coming here in the future if the coffee is nice!"
+    "you walk over to the coffee machine, and make his espresso with extra care."
+    # add coffee making game here if you have time
+    "you put his coffee on a plate with a small biscut, and walk over to his table to serve it to him."
+    p "here you go!"
+    n "thankyou so much!"
+    "You walk away, and wait for him to finish his espresso while he reads the morning newspaper he brought."
+    n "that espresso was the best espresso in town. Thankyou so much!"
+    p "Thankyou! Have a good day!"
+    n "No thank you, what is your name again?"
+    p "[name]."
+    n "well thank you, [name]"
+    "he walks out the door, and you wait for your next customer."
+    show boy_n2_happy at left
+    j "hello!"
+    p "Hey!"
+    j "Could I please get.."
+    $ preferences.text_cps = 10
+    j "aaaaaaaa [drink], please?"
+    $ preferences.text_cps = 40
+    p "the weekly special! A good choice."
+    j "How much will it be?"
+    p "on the house, your my second customer!"
+    j "Wow! Thanks."
+    p "No worries."
+    j "What inpired you to start your own cafe?"
+
+
 
     return
