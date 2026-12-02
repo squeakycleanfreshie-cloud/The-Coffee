@@ -40,7 +40,7 @@ image boy_n4_sad = "images/modnh_bgd_sad.png"
 image old_man_happy_laugh = "images/mmk_mdnylw_happylaugh.png"
 image old_man_angry = "images/mmk_mdnylw_angry.png"
 image old_man_embarrassed = "images/mmk_mdnylw_embarrassed.png"
-image old_man_happy_smile = "images/modnh_bgd_happysmile.png"
+image old_man_happy_smile = "images/mmk_mdnylw_happysmile.png"
 
 # girl sprites
 image girl_n1_angry = "images/sk_bc_angry.png"
@@ -117,7 +117,7 @@ label start:
     "And then you wait for your first customer."
     $ renpy.pause(2.5, hard=True)
     "An old man walks through the door."
-    show old_man_happy_smile at left
+    show old_man_happy_smile at left, bigger
     n "Could I please have a double espresso?"
     p "take away, or have here?"
     n "have here."
@@ -127,7 +127,8 @@ label start:
     n "that is nice."
     n "how much will it be?"
     p "The first 20 customers today get free drinks. So yours is on the house!"
-    show old_man_happy_laugh at left 
+    hide old_man_happy_smile
+    show old_man_happy_laugh at left, bigger
     n "that is very nice of you."
     n "I will be coming here in the future if the coffee is nice!"
     "you walk over to the coffee machine, and make his espresso with extra care."
@@ -142,7 +143,8 @@ label start:
     p "[name]."
     n "well thank you, [name]"
     "he walks out the door, and you wait for your next customer."
-    show boy_n2_happy at left
+    hide old_man_happy_laugh
+    show boy_n2_happy at left, bigger
     j "hello!"
     p "Hey!"
     j "Could I please get.."
@@ -155,7 +157,17 @@ label start:
     j "Wow! Thanks."
     p "No worries."
     j "What inpired you to start your own cafe?"
-
-
+    menu:
+        "I always loved making my own drinks":
+            p "I always loved making my own drinks"
+        "I have always wanted to start my own buisness":
+            p "I have always wanted to start my own buisness"
+        "My sister always wanted a cafe, so I did it for her":
+            p "My sister always wanted a cafe, so I did it for her"
+            j "Well I bet she will love this whenever she visits if she hasn't already"
+            hide player_happy
+            show player_worried at center, bigger
+            "A sour taste fills your mouth."
+            p "Yeah."
 
     return
