@@ -82,7 +82,7 @@ label start:
     show player_happy at center, bigger
     "After months of preperation, your cafe is finally ready to open."
     "You have built this place from scratch"
-    scene cafe bg with fade
+    scene cafe_bg with fade
     show player_happy at center, bigger
     "Painted all the walls, designed all of the interior, and created all the drinks."
     "You write your name on a name tag"
@@ -216,4 +216,5 @@ label start:
     p "I guess I gotta start charging if I want to keep this place alive"
     scene cafe_night 
     "You walk home, and hop straght into bed, tired from the big day you had today."
+    scene cafe_bg with fade
     return
