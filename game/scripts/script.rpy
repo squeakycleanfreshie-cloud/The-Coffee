@@ -3,6 +3,7 @@ define p = Character("[name]")
 define n = Character("Nick")
 define j = Character("Jake")
 define l = Character("Lara")
+define s = Character("Sienna")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -266,11 +267,7 @@ label start:
             l "I guess we will get four"
         "The coffee":
             p "Probably a nice simple coffee"
-            l "Ew. Coffee is gross. What else do you have?"
-            menu:
-                "The [drink]"
-                "The Iced Matcha"
-                "The Specialty Drinks"
+            l "Ew. Coffee is gross. We will just get four matchas please"
         "The Iced Matcha":
             p "A simple iced matcha, maybe with like some sort of fruit flavour"
             p "Like mango or strawberry."
@@ -281,12 +278,38 @@ label start:
             jump teen_girl_encounter
 
         "The specialty drinks":
+            l "What does that even mean?"
+            p "Like we have a ceremonial grade matcha"
+            p "And like some iced teas"
+            p "and some teas"
+            p "but whatever you get I promise it will be good."
+            l "Oh."
+            l "Okay, we will get one of each of your best four drinks please."
+            p "Sounds good! Any bakery goods, from our partner, butternut bakery."
+            l "ew. no thanks."
+            jump teen_girl_encounter
 
 label teen_girl_encounter:
     "You put 4 drinks into the till, and they demand you to split the bill between them."
     "Even though they are rude, you still give them nice customer service."
     "Once they finish paying, you rush to make their drinks."
-    ""
+    "You hand their drinks to them, and they look unimpressed"
+    "As soon as they take a sip, their mood goes from annoyed, to happy."
+    "They whisper in their group"
+    l "Theese drinks are not that bad"
+    s "Yeah, they are actually really good."
+    "They keep chatting, enjoying their drinks"
+    "this is the real reason you started a cafe."
+    "to make people happy and bring people together."
+    "The girls finsh their drinks, and walk over to you to give back their glasses"
+    l "sorry for being a bit rude."
+    l "the drinks were really good."
+    hide player_happy 
+    show player_blush_smile at center
+    l "and we will post about it on out flip-flop."
+    l "and hopefully this place is full!"
+    p "thanks!"
+    
 
 
     return
