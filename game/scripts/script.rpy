@@ -2,6 +2,7 @@
 define p = Character("[name]")
 define n = Character("Nick")
 define j = Character("Jake")
+define l = Character("Lara")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -220,7 +221,9 @@ label start:
     scene cafe_night 
     show player_happy at center, bigger
     "You walk home, and hop straght into bed, tired from the big day you had today."
+    # end of day ayyy
     scene cafe_bg with fade
+    # start of next day ayyy!
     $ renpy.notify("Day 2")
     show player_happy at center, bigger
     "A new day, a new morning, new opportunities"
@@ -237,5 +240,53 @@ label start:
         p "I think that is the perfect price."
     else:
         p "A bit expensive, don't you think?"
+    "You put up the price list, and put it up."
+    "Then you open the cafe. You hope you get lots of customers!"
+    $ renpy.notify("The store is open!")
+    show girl_n1_happy at left
+    # TODO: change to girl n2
+    show girl_n1_sad at right
+    "A group of teen girls walk up, videoing the cafe and taking pictures."
+    menu:
+        "Ask them if they need help":
+            p "Do you need any help?"
+            hide girl_n1_happy
+            show girl_n1_angry at left
+            l "We are fine, thankyou"
+            "She says this with a rude tone"
+        "Wait for them to come to you":
+            "You wait for the girls to come to you when they finish reccording the cafe."
+    "The girls finish reccording, and walk over to the counter to order"
+    l "what is {i}your{/i} favourite drink?"
+    p "Uhh. That would be:"
+    menu:
+        "[drink]":
+            p "Probably the [drink]"
+            l "Sounds ok i mean."
+            l "I guess we will get four"
+        "The coffee":
+            p "Probably a nice simple coffee"
+            l "Ew. Coffee is gross. What else do you have?"
+            menu:
+                "The [drink]"
+                "The Iced Matcha"
+                "The Specialty Drinks"
+        "The Iced Matcha":
+            p "A simple iced matcha, maybe with like some sort of fruit flavour"
+            p "Like mango or strawberry."
+            l "Sure, we will each get one."
+            p "One of what, sorry?"
+            l "The mango matcha, duh."
+            p "Oh, I'm so sorry, let me get that sorted"
+            jump teen_girl_encounter
+
+        "The specialty drinks":
+
+label teen_girl_encounter:
+    "You put 4 drinks into the till, and they demand you to split the bill between them."
+    "Even though they are rude, you still give them nice customer service."
+    "Once they finish paying, you rush to make their drinks."
+    ""
+
 
     return
