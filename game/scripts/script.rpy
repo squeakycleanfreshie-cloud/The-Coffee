@@ -416,19 +416,43 @@ label teen_girl_encounter:
             "he takes the orders, and you make them"
             "The cafe gets really busy, and you are barley keeping on top of the orders."
             "But you just float by, making drinks, toasties and heating up the cookies."
+            "In the afternoon Maverick has to go, and you give him his pay."
+            jump cafe_close_day_3
         "Try to manage everything by yourself":
             "You try to get everybody to calm down. You take 10 orders, and then make thoose 10 orders."
             "People get angry."
             a "Why is this so slow?"
             b "I want my matcha!"
             p "I'm sorry guys! Its just me. I will try get your orders as soon as possible."
-            "You keep making"
+            "You keep making drinks, and the avarage wait for customers is 30mins"
+            "But you still keep up the drink quality, and everyone really enjoys their drinks"
+            "Your happy that you got everything done."
+            jump cafe_close_day_3
 
         "Close the store":
             "You close the store and go home. Everyone in the queue is angry."
             p "I am sorry! I can't manage this on my own. Please come back another day."
             "You walk home and sleep, sad with the decision you made."
+            "Customers: 0."
+            "Drinks Poured: 0"
+            "Profits: $0"
+            "Most Popular Item: Air"
+            "Happiness: Very Low"
             jump end_of_day_3
+
+label cafe_close_day_3:
+        scene cafe_afternoon
+        "The customers slowly die away, until the line dissapears"
+        "the day went really well. You clean up the cafe and calculate profits."
+        "Customers: 500"
+        "Drinks Poured: 672"
+        "Profits: $2000"
+        "Most Popular Item: [drink]"
+        "Happiness: Extreemly High"
+        "The day was very sucessful, and your happy with your achivments."
+        scene cafe_night
+        "You close up the cafe, and pack up for the night."
+        jump end_of_day_3
 
 
 label end_of_day_3
