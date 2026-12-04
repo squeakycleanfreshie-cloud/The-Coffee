@@ -456,5 +456,35 @@ label cafe_close_day_3:
 
 
 label end_of_day_3
-    "Bro, this is all i have"
+    scene cafe_outside_bg
+    "You wake up, exausted."
+    "You didn't get a very good sleep."
+    "You check the clock."
+    "It is 5AM. Too early to get up. Too late to go back to sleep"
+    "You just lie in bed, staring at the celing"
+    $ renpy.pause(4, hard=True)
+    "Time passes eventually. You make yourself some breakfast."
+    menu:
+        "Pancakes":
+            "You get some of your premade batter out of the fridge"
+            "You cook the pancackes, and add some yoghurt and fruit, and devour them"
+            "Delicous!"
+        "Porridge":
+            "You get oats and milk, and boil them on a pan"
+            "You cook it perfectly to your liking, and devour it"
+            "Yum!"
+        "Avocado Toast":
+            "You mash some avocadoes with salt and pepper"
+            "You smear it on some sourdough, and eat it."
+            "Delicous."
+    "You check your phone."
+    "Todays the day."
+    "Your whole family is visiting the cafe."
+    "You have to make them as happy as possible"
+    "They have always been so hard on you."
+    "You rush over to the cafe. Another line is outside, waiting for their drinks."
+    "You really need to hire some permanent staff. The cafe opens in 30 mins."
+    "You open your phone to print out a staff needed poster. You will interveiw anyone who signs up after work."
+    "You put it up on the front door, and get the rest of the cafe open."
+    "What "
     return
