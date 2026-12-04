@@ -4,6 +4,7 @@ define n = Character("Nick")
 define j = Character("Jake")
 define l = Character("Lara")
 define s = Character("Sienna")
+define la = Character("Laila")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -217,6 +218,7 @@ label start:
     "Customers: 50."
     "Profits: -$345"
     "Drinks Poured: 55"
+    "Most Popular Item: [drink]"
     "Happiness: High"
     p "I guess I gotta start charging if I want to keep this place alive"
     scene cafe_night 
@@ -309,7 +311,71 @@ label teen_girl_encounter:
     l "and we will post about it on out flip-flop."
     l "and hopefully this place is full!"
     p "thanks!"
-    
+    "they walk out the store happier and nicer than they came in."
+    scene cafe_afternoon
+    show player_happy at center
+    "You wait for more customers to come, but the rest of the day is quiet."
+    "An occaisional customer walks in the doors here and there, and you make them there drinks"
+    "One customer comes in and orders one coffee, and then works for four hours in the cafe."
+    menu:
+        "Ask them to buy something if they want to keep working":
+            p "Hello, I was wondering weather you could buy something to keep working"
+            la "Oh, sure! I'm sorry, I got so locked in on work, I forgot how much time passed."
+            la "Do you know how long it has been?"
+            p "Four hours."
+            la "I am so sorry. I thought it had only been 30 mins!"
+            la "Can I buy a toastie and an iced tea, and a flat white?"
+            p "Sure! Thankyou so much for being kind"
+            p "other customers would have been a bit more rude about it!"
+            "You make their order, giving it lots of care."
+            # maybe add cafe game here?
+            p "Here is your order!"
+            la "Thanks!"
+            "She keeps working, for another hour until the cafe closes."
+        "Ask them to leave":
+            p "Exuse me, you have been here for four hours, working, on only one drink"
+            p "Could you please leave."
+            la "I'm so sorry! Can I order some drinks now?"
+            p "It is too late. Please come back tommowrow"
+            # mood angry
+            la "I won't be. Your service is so rude!"
+            "They pack up and walk out of the resturant, unimpressed"
+        "Leave them alone":
+            "You let them keep working, and eventually they call you over."
+            la "I just realised I have been here for 4 hours! The time went so quick"
+            la "Can I leave you a tip to make up for it?"
+            p "Sure!"
+            la "They put a $50 note inside the tip jar."
+            p "Thankyou so much!"
+            la "No worries. I will be coming here in the future"
+            p "Let me get you a drink, on the house."
+            la "Can I just get a cappuchino?"
+            p "Coming right up!"
+            "You make her the drink, and give it to her."
+            "She keeps working, for another hour until the cafe closes."
+    scene cafe_night
+    "Second day on the cafe, you pack everything up, and count profits"
+    if drink_price < 5:
+        "Customers: 70."
+        "Drinks Poured: 85"
+        "Profits: $200"
+        "Most Popular Item: Iced Matcha"
+        "Happiness: High"
+        p "Really Busy. Maybe I might have to hire some staff?"
+    elif drink_price <= 14:
+        "Customers: 45."
+        "Drinks Poured: 52"
+        "Profits: $400"
+        "Most Popular Item: Iced Matcha"
+        "Happiness: High"
+        p "A good day at the cafe!"
+    else:
+        "Customers: 15."
+        "Drinks Poured: 18"
+        "Profits: $95"
+        "Most Popular Item: Espresso"
+        "Happiness: Medium"
+        p "Quiet day. Maybe I priced it too high."
 
 
     return
