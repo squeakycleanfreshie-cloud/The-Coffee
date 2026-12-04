@@ -376,6 +376,7 @@ label teen_girl_encounter:
         "Most Popular Item: Espresso"
         "Happiness: Medium"
         p "Quiet day. Maybe I priced it too high."
-
+    "You finish closing up the store, and go home."
+    scene cafe_bg
 
     return
