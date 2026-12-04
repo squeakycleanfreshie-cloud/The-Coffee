@@ -5,6 +5,14 @@ define j = Character("Jake")
 define l = Character("Lara")
 define s = Character("Sienna")
 define la = Character("Laila")
+define m = Character("Maverick")
+define a = Character("Ashley")
+define b = Character("Bear")
+define c = Character("Clancy")
+define d = Character("Derick")
+define e = Character("Edna")
+define f = Character("Freya")
+define g = Character("Garland")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -354,6 +362,7 @@ label teen_girl_encounter:
             "You make her the drink, and give it to her."
             "She keeps working, for another hour until the cafe closes."
     scene cafe_night
+    show player_happy at center
     "Second day on the cafe, you pack everything up, and count profits"
     if drink_price < 5:
         "Customers: 70."
@@ -378,5 +387,50 @@ label teen_girl_encounter:
         p "Quiet day. Maybe I priced it too high."
     "You finish closing up the store, and go home."
     scene cafe_bg
+    "You wake up, feeling good about the day ahead."
+    "You go to the store, only to find a massive queue, down the street of people."
+    "You go unlock the store, and ask the person at the front some questions."
+    p "Why are so many people?"
+    m "This place went viral on flip flop! The drinks look so good!"
+    p "Thanks! How long have you been waiting here?"
+    m "Since 3AM! We really want to try your drinks."
+    "You quickly setup the cafe, so the people outside don't have to wait any longer."
+    m "Could I please get an [drink]?"
+    p "Coming right up!"
+    "The croud is too much to handle. you can't take all the orders and make all the drinks at the same time"
+    menu:
+        "Call up one of your freinds":
+            "You call off maverick, your unemployed freind."
+            "He is always available"
+            p "Hey maverick, can you help me with my cafe? It is really busy"
+            m "I don't know?"
+            p "I'll pay you."
+            m "I'm in!"
+            m "I'm 10 minutes away, driving now."
+            "You keep taking orders, and wait for him to arrive."
+            "He arrives after 11 minutes"
+            m "I'm here!"
+            p "Thank god your here!"
+            p "Can you just take orders, you know how to use the machine right?"
+            m "On it, [name]!"
+            "he takes the orders, and you make them"
+            "The cafe gets really busy, and you are barley keeping on top of the orders."
+            "But you just float by, making drinks, toasties and heating up the cookies."
+        "Try to manage everything by yourself":
+            "You try to get everybody to calm down. You take 10 orders, and then make thoose 10 orders."
+            "People get angry."
+            a "Why is this so slow?"
+            b "I want my matcha!"
+            p "I'm sorry guys! Its just me. I will try get your orders as soon as possible."
+            "You keep making"
 
+        "Close the store":
+            "You close the store and go home. Everyone in the queue is angry."
+            p "I am sorry! I can't manage this on my own. Please come back another day."
+            "You walk home and sleep, sad with the decision you made."
+            jump end_of_day_3
+
+
+label end_of_day_3
+    "Bro, this is all i have"
     return
