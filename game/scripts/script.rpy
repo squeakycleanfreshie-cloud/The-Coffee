@@ -13,6 +13,9 @@ define d = Character("Derick")
 define e = Character("Edna")
 define f = Character("Freya")
 define g = Character("Garland")
+define ast = Character("Astrid")
+define ati = Character("Atticus")
+define so = Character("Sol")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -486,5 +489,32 @@ label end_of_day_3
     "You really need to hire some permanent staff. The cafe opens in 30 mins."
     "You open your phone to print out a staff needed poster. You will interveiw anyone who signs up after work."
     "You put it up on the front door, and get the rest of the cafe open."
-    "What "
+    "You think you will get your sister to help you with the cafe today, just until you get some staff"
+    "Your family arrives, but look really suprised when they see the quque."
+    "They walk to the back of the queue, but you text them"
+    p "Come on in guys!"
+    ast "Sure!"
+    "They come to the front of the queue again"
+    ast "Hey [name]!"
+    ati "Hey Son!"
+    so "Hey Darling"
+    p "Hi!"
+    ast "I haven't seen you in a while!"
+    p "Yeah guys, come on in, i've missed you!"
+    p "Also Astrid, when I open the cafe can you help me take orders?"
+    ast "What do I do exactly?"
+    p "Just tap what people tell you they want."
+    p "It is just like ordering at macyonalds."
+    p "Your used to that."
+    ast "On it!"
+    "You have a little chat with your family, catching up with them"
+    "Eventually it is time to open the cafe. There is about 30 people in the line today."
+    "More and more people grow the line, so it sorta just stays the same length constantly."
+    "You open the door, and your sister starts taking orders. You make sure to also sort out some drinks for the family."
+    "The day is going really good. You talk to your sister while making drinks, and it is really enjoyable"
+    "After an hour, your family finsihed their drinks, and tells you they have to go."
+    so "Bye honey"
+    ati "Your cafe was incredible"
+    ati "We are really proud of you. You have made something incredible."
+    so "Also honey, "
     return
