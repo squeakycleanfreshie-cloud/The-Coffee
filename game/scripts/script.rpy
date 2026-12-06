@@ -608,8 +608,25 @@ label end_of_day_3
     "Most Popular Item: Sticky Toffee Matcha"
     "Happiness: Medium"
     "You walk home, overwhelmed, but not sad."
-    scene cafe with fade
-    "You make yourself some pasta, and fall asleep."
+    "When you arrive, You want to make yourself some pasta."
+    menu:
+        "Tomato":
+            $ pasta = "Tomato"
+        "Alfredo":
+            $ pasta = "Alfredo"
+        "Carbonara":
+            $ pasta = "Carbonara"
+        "Bolongaise":
+            $ pasta = "Bolognase"
+        "Brown butter and Sage":
+            $ pasta = "Brown Butter and Sage"
+        "Instant Noodles":
+            $ pasta = "Instant Noodles"
+label pasta:
+    "You cook up the [pasta], smelling the amazing aromas coming off your dish."
+    "It tastes incredible."
+    "You finish the pasta, and go to bed."
+
 
 
     return
