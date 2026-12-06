@@ -88,6 +88,9 @@ transform shake:
         repeat 4
     ease 0.15 yoffset 0 rotate 0
 
+# variables
+default sunset_picnic = False
+
 
 # game start
 label start:
@@ -516,5 +519,32 @@ label end_of_day_3
     so "Bye honey"
     ati "Your cafe was incredible"
     ati "We are really proud of you. You have made something incredible."
-    so "Also honey, "
+    so "Also honey, its freyas 1 year anniversery tommorow"
+    so "We are all going to go to a drink at sunset on the beach."
+    so "I know it is a really hard time for you, so you don't have to come if it is going to make you too sad."
+    menu:
+        "Go":
+            $ sunset_picnic = True
+            p "I am strong. I can do this"
+            so "I'm happy for you [name]"
+            so "I'm happy that you are moving on"
+            so "and growing."
+            so "See you tommorow darling."
+            p "Bue"
+
+        "Don't Go":
+            $ sunset_picnic = False
+            p "I'm sorry mum, I don't think I can go."
+            so "I understand, [name]"
+            "Your eyes water up, and you feel sad."
+            so "I am sorry for upsetting you darling."
+            so "But I'm so proud of you."
+            p "It was all she wanted."
+            so "what?"
+            p "She wanted a cafe."
+            p "She wanted to open a cafe."
+            p "I did it for her."
+            so "Wow. Darling."
+            so "That is inspiring."
+            "The conversation ends from there"
     return
