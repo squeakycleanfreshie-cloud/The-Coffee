@@ -59,9 +59,9 @@ image old_man_embarrassed = "images/mmk_mdnylw_embarrassed.png"
 image old_man_happy_smile = "images/mmk_mdnylw_happysmile.png"
 
 # girl sprites
-image girl_n1_angry = "images/sk_bc_angry.png"
-image girl_n1_happy = "images/sk_bc_happysmile.png"
-image girl_n1_sad = "images/sk_bc_sad.png"
+image girl_n1_angry = "images/lilia_modnbag_angry.png"
+image girl_n1_happy = "images/lilia_modnbag_happysmile.png"
+image girl_n1_sad = "images/lilia_modnbag_sad.png"
 
 # drinks
 image b_matcha = "images/ban_matcha.png"
@@ -530,7 +530,7 @@ label end_of_day_3
             so "I'm happy that you are moving on"
             so "and growing."
             so "See you tommorow darling."
-            p "Bue"
+            p "Bye"
 
         "Don't Go":
             $ sunset_picnic = False
@@ -546,5 +546,9 @@ label end_of_day_3
             p "I did it for her."
             so "Wow. Darling."
             so "That is inspiring."
-            "The conversation ends from there"
+
+    "The conversation ends from there, and your family says their final goodbyes and leaves."
+    "Your sister stays"
+
+
     return
