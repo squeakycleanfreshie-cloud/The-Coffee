@@ -462,7 +462,7 @@ label cafe_close_day_3:
 
 
 label end_of_day_3
-    scene cafe_outside_bg
+    scene cafe_outside_bg with fade
     "You wake up, exausted."
     "You didn't get a very good sleep."
     "You check the clock."
@@ -548,7 +548,68 @@ label end_of_day_3
             so "That is inspiring."
 
     "The conversation ends from there, and your family says their final goodbyes and leaves."
-    "Your sister stays"
+    "Your sister stays to help with the overwhelming ammount of people"
+    ast "Lets lock in"
+    "She takes the orders, and you make all the drinks."
+    "You look over and she is dealing with some rude customers."
+    f "I asked for 3 matchas, and I got 2!"
+    ast "Could you please just give me your reciept?"
+    f "I never got one!"
+    ast "That can't be true. I gave one to everyone."
+    f "Well you didn't give one to me."
+    menu:
+        "Give her the matcha, even though shes wrong":
+            "You tap astrid on the back"
+            p "Just give her the drink astrid."
+            ast "But she obviously didn't pay for it."
+            p "We don't have time to argue."
+            ast "Ugh."
+            ast "Don't worry Ma'am, I will give you another drink to make up for this"
+            f "Thanks."
+            "She says this rolling her eyes."
+            "You make her matcha and give it to her"
+            "She snatches it and humfhs away"
+            ast "I hate rude customers."
+            p "Same."
+            ast "Especially when they are rude, after we help them"
+            p "Yeah"
+
+        "Don't give her anything":
+            "You jump in to help astrid"
+            p "I'm sorry ma'am, If you lost your receipt, we can't get your drink."
+            "She walks away, knowing she was in the wrong."
+            ast "Thanks."
+            p "No worries."
+
+    scene cafe_afternoon
+    "You keep taking orders, making drinks, and the rest of the day "
+    "The day slowly ends, and the queue dies down."
+    "The time reaches 5:00, and you close the store."
+    "Astrid leaves, and you check your phone."
+    "30 emails!"
+    "All enquiring about the job."
+    "You were expecting to get like 3 applications!"
+    "How do you go through them?"
+    menu:
+        "Optimal Stopping Point":
+            "You go through 61% of the applications. From then, you choose the best few applications after that, and any that were good before."
+            "You then email back them for an interveiw!"
+        "Go through all of them":
+            "You go through every single application, one at a time"
+            "You get a shortlist of people, -3 people. You email them back for an interveiw, tommorow morning at 5AM"
+        "Use AI":
+            "You import all of the resumes into AI"
+            "It comes back with a list of entrys that you email back for an interveiw, tommorow morning at 5"
+    scene cafe_night
+    "You close the cafe, and make sure everything is cleaned up."
+    "Customers: 600"
+    "Drinks Poured: 849"
+    "Profits: $2500"
+    "Most Popular Item: Sticky Toffee Matcha"
+    "Happiness: Medium"
+    "You walk home, overwhelmed, but not sad."
+    scene cafe with fade
+    "You make yourself some pasta, and fall asleep."
 
 
     return
