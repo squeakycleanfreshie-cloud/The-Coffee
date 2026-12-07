@@ -594,12 +594,15 @@ label end_of_day_3
         "Optimal Stopping Point":
             "You go through 61% of the applications. From then, you choose the best few applications after that, and any that were good before."
             "You then email back them for an interveiw!"
+            $ interveiw = "osp"
         "Go through all of them":
             "You go through every single application, one at a time"
             "You get a shortlist of people, -3 people. You email them back for an interveiw, tommorow morning at 5AM"
+            $ interveiw = "All"
         "Use AI":
             "You import all of the resumes into AI"
             "It comes back with a list of entrys that you email back for an interveiw, tommorow morning at 5"
+            $ interveiw = "AI"
     scene cafe_night
     "You close the cafe, and make sure everything is cleaned up."
     "Customers: 600"
@@ -626,6 +629,56 @@ label pasta:
     "You cook up the [pasta], smelling the amazing aromas coming off your dish."
     "It tastes incredible."
     "You finish the pasta, and go to bed."
+    scene cafe with fade
+    "You wake up, late for the cafe interveiws!"
+    "You rush over to the cafe, holding you question notes."
+    "You arrive 10mins before the meeting is due to start. Only 2 people sit outside the cafe."
+    "You setup two chairs and a table, and get your notes ready."
+    "You invite the first person in."
+    if interveiw == "AI":
+        p "Hello."
+        d "Hi."
+        p "Can I ask you your name, and a little bit about you?"
+        d "Hello, My name is derick. I'm 22 years old, and I like making drinks from my home. Although I have never worked in a cafe before, I know how to make a decent coffee."
+        p "Amazing!"
+        p "Now, where do you see yourself in a year?"
+        d "I want to get better at making drinks, and challenge myself to experiment with new flavours."
+        p "Amazing."
+        p "Now we are going to move onto the practical part of the interveiw."
+        "You shift them over to the coffee making station, and tell them an order to make."
+        p "Please make an iced matcha, a flat white and a hot chocolate."
+        d "Coming right up."
+        "They make the drinks."
+        "You take a sip of each one."
+        "Matcha: 4/10"
+        "Coffee: 9/10"
+        "Chocolate: 7/10"
+        p "Do you like making more traditional coffee drinks?"
+        d "Yeah. I'm not really a fan of matcha or anything."
+        p "At out cafe, we like making specialty drinks. "
+        p "For example, this weeks special is [drink]"
+        p "Do you think you will be able to make that?"
+        d "Yes. I am willing to try my hardest and learn."
+        p "Okay amazing. Thats all i need currently. How early can you start?"
+        d "Today."
+        p "Even more amazing!"
+        p "Okay I'm going to give an interveiw to the other person, and I will call you on the result after."
+        d "Amazing!"
+        "They walk outside and you call the other person in."
+        e "Hey!"
+        p "Hello, Edna right?"
+        e "Yes thats me."
+        p "before we start could you please give a little info about you?"
+        e "Okay sure! My name is edna, I have worked in cafes for years, and when I cane to your cafe, it felt different"
+        e "it was just so cozy! And your menu is incredible."
+        p "Thanks"
+    elif interveiw == "All":
+    elif interveiw == "osp":
+    else:
+        "There has been a bug. This is the devs fault, not yours"
+
+
+
 
 
 

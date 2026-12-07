@@ -10,6 +10,9 @@ A cozy, cute and magical visual novel set inside a small cafe. Make choices, tal
 - Custom Music
 - Cute Theme
 
+## How to play
+Click to advance to the next linr of dialog.
+
 ## Assets
 I got all my assets from itch.io, here are the Authours. Thankyou so much for making theese incredible free assets:
 
