@@ -16,7 +16,7 @@ define g = Character("Garland")
 define ast = Character("Astrid")
 define ati = Character("Atticus")
 define so = Character("Sol")
-define worker = Character("[worker]")
+define w = Character("[worker]")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -735,5 +735,41 @@ label pasta:
         "Edna":
             $ worker = "edna"
             "[pick_e]"
-
+    "You call [worker], and get them to come back to the cafe"
+    w "Hi!"
+    p "Hello, Congratulations."
+    w "Thank you so much for this job."
+    p "Well you deserved it!"
+    "You give [worker] a tour of the cafe. All the machines, POS and everything."
+    p "Are you ready to open?"
+    w "yes!"
+    "You open the cafe, from the queue of people that has been wating, and people come rushing in."
+    "You and [name] work really well as a team."
+    "The day is going very smoothly"
+    "Orders come in, and out."
+    "You spot someone similar coming into the cafe."
+    "It is one of the cafe owners in the area."
+    b "Hello, what is your name again?"
+    p "[name]"
+    b "well hello, [name]"
+    p "Hey"
+    b "My name is Bear. I run the cafe next door."
+    b "ever since you opened your cafe, mine has been...not very busy"
+    p "I'm so sorry about that. Is their anything I can do to help?"
+    b "Shut down."
+    b "joking."
+    b "but seriously, I might need to shut down my cafe because of you. I know it has only been a week, but if buisness keeps being this bad..."
+    p "I'm sorry about that. I just don't know what I can do to help"
+    b "I don't know either. But my dad is a lawyer."
+    p "Cool. Why is this relevant?"
+    b "Because! It would be a shame if this cafe got suede for fraud, or something like that, anyway."
+    p "What?"
+    b "I think you know what I am suggesting."
+    p "You do know I have security cameras, recording what your saying."
+    b "But I didn't say anything?"
+    b "You said stuff, not me."
+    "Bear walks away, leaving you more confused than before."
+    "Luckily, you caught everything on the security cameras"
+    "So he can't even try to cross a line."
+    
     return
