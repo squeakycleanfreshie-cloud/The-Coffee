@@ -16,6 +16,7 @@ define g = Character("Garland")
 define ast = Character("Astrid")
 define ati = Character("Atticus")
 define so = Character("Sol")
+define worker = Character("[worker]")
 
 # scenes
 image cafe_outside_bg = "images/Cafe_Street.jpg"
@@ -629,57 +630,110 @@ label pasta:
     "You cook up the [pasta], smelling the amazing aromas coming off your dish."
     "It tastes incredible."
     "You finish the pasta, and go to bed."
-    scene cafe with fade
+    scene cafe_bg with fade
     "You wake up, late for the cafe interveiws!"
     "You rush over to the cafe, holding you question notes."
     "You arrive 10mins before the meeting is due to start. Only 2 people sit outside the cafe."
     "You setup two chairs and a table, and get your notes ready."
-    "You invite the first person in."
-    if interveiw == "AI":
-        p "Hello."
-        d "Hi."
-        p "Can I ask you your name, and a little bit about you?"
-        d "Hello, My name is derick. I'm 22 years old, and I like making drinks from my home. Although I have never worked in a cafe before, I know how to make a decent coffee."
-        p "Amazing!"
-        p "Now, where do you see yourself in a year?"
-        d "I want to get better at making drinks, and challenge myself to experiment with new flavours."
-        p "Amazing."
-        p "Now we are going to move onto the practical part of the interveiw."
-        "You shift them over to the coffee making station, and tell them an order to make."
-        p "Please make an iced matcha, a flat white and a hot chocolate."
-        d "Coming right up."
-        "They make the drinks."
-        "You take a sip of each one."
-        "Matcha: 4/10"
-        "Coffee: 9/10"
-        "Chocolate: 7/10"
-        p "Do you like making more traditional coffee drinks?"
-        d "Yeah. I'm not really a fan of matcha or anything."
-        p "At out cafe, we like making specialty drinks. "
-        p "For example, this weeks special is [drink]"
-        p "Do you think you will be able to make that?"
-        d "Yes. I am willing to try my hardest and learn."
-        p "Okay amazing. Thats all i need currently. How early can you start?"
-        d "Today."
-        p "Even more amazing!"
-        p "Okay I'm going to give an interveiw to the other person, and I will call you on the result after."
-        d "Amazing!"
-        "They walk outside and you call the other person in."
-        e "Hey!"
-        p "Hello, Edna right?"
-        e "Yes thats me."
-        p "before we start could you please give a little info about you?"
-        e "Okay sure! My name is edna, I have worked in cafes for years, and when I cane to your cafe, it felt different"
-        e "it was just so cozy! And your menu is incredible."
-        p "Thanks"
-    elif interveiw == "All":
-    elif interveiw == "osp":
-    else:
+
+    python:
+        if interveiw == "AI":
+            intro_line = "The AI's shortlist said both were 'strong matches'. You never saw the other 28 resumes."
+            d_matcha, d_coffee, d_choc = 4, 9, 7
+            e_matcha, e_coffee, e_choc = 9, 8, 9
+            d_extra = "The AI said he was high potential hire. His matcha is bad thoug"
+            e_extra = "The AI said her experience was good"
+            pick_d = "The AI ranked Edna higher but you didn't listen"
+            pick_e = "The AI ranked Edna higher"
+        elif interveiw == "All":
+            intro_line = "You read all 30 applications by hand. It took hours, but you chose these two yourself."
+            d_matcha, d_coffee, d_choc = 5, 9, 8
+            e_matcha, e_coffee, e_choc = 9, 8, 9
+            d_extra = "You remember his application. It was the only one that made you smile."
+            e_extra = "Her application was neat and detailed"
+            pick_d = "You trusted your gut over the paperwork."
+            pick_e = "After all that reading, the safe choice felt right."
+        elif interveiw == "osp":
+            intro_line = "You skipped the first 61 percent as a benchmark, then took the first one that beat it."
+            d_matcha, d_coffee, d_choc = 4, 9, 7
+            e_matcha, e_coffee, e_choc = 9, 8, 9
+            d_extra = "You write his scores down. This is your benchmark now."
+            e_extra = "She beat your benchmark in two of three drinks."
+            pick_d = "Edna beat the benchmark, but you hired Derick anyway."
+            pick_e = "Edna beat the benchmark. The rule says hire her."
+        else:
+            intro_line = None
+
+    if intro_line is None:
         "There has been a bug. This is the devs fault, not yours"
+        return
 
-
-
-
-
+    "[intro_line]"
+    "You invite the first person in."
+    p "Hello."
+    d "Hi."
+    p "Can I ask you your name, and a little bit about you?"
+    d "Hello, My name is derick. I'm 22 years old, and I like making drinks from my home. Although I have never worked in a cafe before, I know how to make a decent coffee."
+    p "Amazing!"
+    p "Now, where do you see yourself in a year?"
+    d "I want to get better at making drinks, and challenge myself to experiment with new flavours."
+    p "Amazing."
+    p "Now we are going to move onto the practical part of the interveiw."
+    "You shift them over to the coffee making station, and tell them an order to make."
+    p "Please make an iced matcha, a flat white and a hot chocolate."
+    d "Coming right up."
+    "They make the drinks."
+    "You take a sip of each one."
+    "Matcha: [d_matcha]/10"
+    "Coffee: [d_coffee]/10"
+    "Chocolate: [d_choc]/10"
+    "[d_extra]"
+    p "Do you like making more traditional coffee drinks?"
+    d "Yeah. I'm not really a fan of matcha or anything."
+    p "At out cafe, we like making specialty drinks. "
+    p "For example, this weeks special is [drink]"
+    p "Do you think you will be able to make that?"
+    d "Yes. I am willing to try my hardest and learn."
+    p "Okay amazing. Thats all i need currently. How early can you start?"
+    d "Today."
+    p "Even more amazing!"
+    p "Okay I'm going to give an interveiw to the other person, and I will call you on the result after."
+    d "Amazing!"
+    "They walk outside and you call the other person in."
+    e "Hey!"
+    p "Hello, Edna right?"
+    e "Yes thats me."
+    p "before we start could you please give a little info about you?"
+    e "Okay sure! My name is edna, I have worked in cafes for years, and when I cane to your cafe, it felt different"
+    e "it was just so cozy! And your menu is incredible."
+    p "Thanks"
+    p "next, I want to know how you handle rush hours?"
+    e "Yeah, so I just stay strong, make sure everybody is happy, and work as a team."
+    p "Now we are going to move onto the practical part of the interveiw."
+    "You shift them over to the coffee making station, and tell them an order to make."
+    p "Please make an iced matcha, a flat white and a hot chocolate."
+    e "Amazing!"
+    "She makes the drinks."
+    "You take a sip of each one."
+    "Matcha: [e_matcha]/10"
+    "Coffee: [e_coffee]/10"
+    "Chocolate: [e_choc]/10"
+    "[e_extra]"
+    p "Theese are really good."
+    p "When is the earliest you can start work?"
+    e "Today!"
+    p "Also, what cafes have you worked at?"
+    e "Addition Coffee, and Calibrate coffee."
+    p "Wow, your perfect."
+    p "You are free to leave, and I'm going to make a decision, and I will call you if you get it."
+    e "Okay great!"
+    "who do you hire?"
+    menu:
+        "Derick":
+            $ worker = "derick"
+            "[pick_d]"
+        "Edna":
+            $ worker = "edna"
+            "[pick_e]"
 
     return
