@@ -11,7 +11,7 @@ A cozy, cute and magical visual novel set inside a small cafe. Make choices, tal
 - Cute Theme
 
 ## How to play
-Click to advance to the next linr of dialog.
+Click to advance to the next line of dialog. Play the game here: 
 
 ## Assets
 I got all my assets from itch.io, here are the Authours. Thankyou so much for making theese incredible free assets:
@@ -31,4 +31,6 @@ I kept on growing my knowledge of renpy, and I am trying to challenge myself to 
 I made this game for my week 7 ship of hack clubs terra program. I can't belive that I am 58% of the way their to an ipad!
 
 ## Gallery
-Images coming soon.
+<img width="618" height="353" alt="Screenshot 2026-12-08 at 2 13 30 pm" src="https://github.com/user-attachments/assets/2935ea49-a01f-4b06-b756-84757468ee37" />
+<img width="621" height="348" alt="Screenshot 2026-12-08 at 2 13 56 pm" src="https://github.com/user-attachments/assets/16c02c69-8a17-459c-84f0-38c657f5df81" />
+<img width="621" height="345" alt="Screenshot 2026-12-08 at 2 13 45 pm" src="https://github.com/user-attachments/assets/4d3afb17-2fbd-4729-be3e-927b51531894" />
